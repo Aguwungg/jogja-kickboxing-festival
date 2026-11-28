@@ -9,13 +9,15 @@ import {
   Users,
   Clock,
   PhoneCall,
+  Ticket,
 } from "lucide-react";
-import { jkbfLinks } from "@/lib/event-config";
+import { jkbfLinks, ticketConfig } from "@/lib/event-config";
+import RegistrationGate from "@/components/common/RegistrationGate";
 
 export const metadata = {
   title: "Official Event Guide: Panduan Hari Pertandingan | JKBF 2026",
   description:
-    "Panduan resmi hari pertandingan Jogja Kickboxing Festival 2026: 19–20 Desember 2026 di GOR Pancasila UGM (GOR Nusantara). Informasi atlet, penonton, dan regulasi WAKO.",
+    "Panduan resmi hari pertandingan Jogja Kickboxing Festival 2026: 19–20 Desember 2026 di GOR Nusantara UGM, Yogyakarta (1 Tatami & 1 Ring). Informasi atlet, penonton, dan regulasi WAKO.",
 };
 
 export default function EventGuidePage() {
@@ -43,7 +45,7 @@ export default function EventGuidePage() {
           </div>
           <div className="lg:col-span-4 lg:pb-2">
             <p className="text-xs sm:text-sm text-[#A1A1AA] font-sans leading-relaxed">
-              Pusat informasi praktis untuk atlet, pelatih, kontingen, dan penonton Jogja Kickboxing Festival 2026 di GOR Pancasila UGM (GOR Nusantara).
+              Pusat informasi praktis untuk atlet, pelatih, kontingen, dan penonton Jogja Kickboxing Festival 2026 di GOR Nusantara UGM, Yogyakarta.
             </p>
           </div>
         </div>
@@ -86,7 +88,7 @@ export default function EventGuidePage() {
       {/* ─────────────────────────────────────────────────────────────────
           SECTION 1: EVENT SUMMARY CARDS (CONFIRMED FACTS)
          ───────────────────────────────────────────────────────────────── */}
-      <section id="ringkasan-event" className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-12 py-12 w-full">
+      <section id="ringkasan-event" className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-12 py-12 w-full scroll-mt-24 sm:scroll-mt-28">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div className="p-6 bg-[#0E0E12] border border-white/10 rounded-xs space-y-3">
             <span className="font-technical text-[10px] uppercase tracking-[0.25em] text-[#D91F2C] font-bold flex items-center gap-2">
@@ -105,10 +107,10 @@ export default function EventGuidePage() {
               <MapPin className="w-4 h-4" /> VENUE UTAMA
             </span>
             <h3 className="font-display text-2xl uppercase text-white">
-              GOR PANCASILA UGM
+              GOR NUSANTARA UGM
             </h3>
             <p className="text-xs text-[#A1A1AA] leading-relaxed">
-              Kini resmi bernama <strong>GOR Nusantara UGM</strong> di kawasan Bulaksumur, Sleman, Yogyakarta.
+              Berlokasi di kawasan Lembah UGM / Bulaksumur, Sleman, Yogyakarta dengan fasilitas <strong>1 Tatami &amp; 1 Ring</strong>.
             </p>
             <Link
               href="/venue"
@@ -136,7 +138,7 @@ export default function EventGuidePage() {
       {/* ─────────────────────────────────────────────────────────────────
           SECTION 2: GUIDANCE FOR ATHLETES & COACHES
          ───────────────────────────────────────────────────────────────── */}
-      <section id="panduan-atlet" className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-12 py-8 w-full">
+      <section id="panduan-atlet" className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-12 py-8 w-full scroll-mt-24 sm:scroll-mt-28">
         <div className="border border-white/10 bg-[#0A0A0D] rounded-xs p-6 sm:p-10 space-y-6">
           <div className="border-b border-white/[0.08] pb-4">
             <div className="inline-flex items-center gap-2 mb-1">
@@ -196,33 +198,35 @@ export default function EventGuidePage() {
             </div>
           </div>
 
-          <div className="pt-2 flex flex-wrap gap-4 border-t border-white/[0.08]">
-            <a
-              href={jkbfLinks.fighterRegistration}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3 bg-[#D91F2C] hover:bg-[#B81521] text-white font-display text-sm tracking-wider uppercase rounded-xs transition-colors font-bold"
-            >
-              <span>FORMULIR PENDAFTARAN ATLET</span>
-              <ArrowUpRight className="w-4 h-4" />
-            </a>
-            <a
-              href={jkbfLinks.fighterSupportWhatsApp}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3 bg-white/[0.06] hover:bg-white/[0.1] border border-white/15 text-white font-technical text-xs uppercase font-bold tracking-wider rounded-xs transition-colors"
-            >
-              <span>KONSULTASI ADMIN REGISTRASI (PRIYA)</span>
-              <ArrowUpRight className="w-3.5 h-3.5" />
-            </a>
-          </div>
+          <RegistrationGate>
+            <div className="pt-2 flex flex-wrap gap-4 border-t border-white/[0.08]">
+              <a
+                href={jkbfLinks.fighterRegistration}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-6 py-3 bg-[#D91F2C] hover:bg-[#B81521] text-white font-display text-sm tracking-wider uppercase rounded-xs transition-colors font-bold"
+              >
+                <span>FORMULIR PENDAFTARAN ATLET</span>
+                <ArrowUpRight className="w-4 h-4" />
+              </a>
+              <a
+                href={jkbfLinks.fighterSupportWhatsApp}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-6 py-3 bg-white/[0.06] hover:bg-white/[0.1] border border-white/15 text-white font-technical text-xs uppercase font-bold tracking-wider rounded-xs transition-colors"
+              >
+                <span>KONSULTASI ADMIN REGISTRASI (PRIYA)</span>
+                <ArrowUpRight className="w-3.5 h-3.5" />
+              </a>
+            </div>
+          </RegistrationGate>
         </div>
       </section>
 
       {/* ─────────────────────────────────────────────────────────────────
           SECTION 3: GUIDANCE FOR SPECTATORS & SUPPORTERS
          ───────────────────────────────────────────────────────────────── */}
-      <section id="panduan-penonton" className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-12 py-8 w-full">
+      <section id="panduan-penonton" className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-12 py-8 w-full scroll-mt-24 sm:scroll-mt-28">
         <div className="border border-white/10 bg-[#0A0A0D] rounded-xs p-6 sm:p-10 space-y-6">
           <div className="border-b border-white/[0.08] pb-4">
             <div className="inline-flex items-center gap-2 mb-1">
@@ -237,16 +241,28 @@ export default function EventGuidePage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs text-[#C4C4CC] leading-relaxed">
-            <div className="p-5 bg-black/60 border border-white/[0.06] rounded-xs space-y-2">
-              <span className="font-technical text-[10px] uppercase tracking-wider text-[#D91F2C] font-bold block">
-                AKSES TIKET &amp; TRIBUN
-              </span>
-              <h4 className="font-display text-lg uppercase text-white">
-                Informasi Akses Masuk
-              </h4>
-              <p>
-                Mekanisme gelang masuk, reservasi penonton, atau tiket tribun resmi akan dipublikasikan secara terbuka melalui kanal Instagram resmi mendekati tanggal perhelatan.
-              </p>
+            <div className="p-5 bg-black/60 border border-[#D91F2C]/40 rounded-xs space-y-3 flex flex-col justify-between">
+              <div className="space-y-2">
+                <span className="font-technical text-[10px] uppercase tracking-wider text-[#EF3340] font-bold block">
+                  AKSES TIKET RESMI • ARTATIX
+                </span>
+                <h4 className="font-display text-lg uppercase text-white">
+                  Tiket Penonton Mulai {ticketConfig.startingPriceDisplay}
+                </h4>
+                <p>
+                  Tersedia kategori Standing, Full Day Pass (Fight + Konser), VIP Ringside, hingga Music Performance Only secara eksklusif di Artatix. {ticketConfig.schoolSpecialNote}
+                </p>
+              </div>
+              <a
+                href={jkbfLinks.ticketsArtatix}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 px-4 py-2.5 bg-[#D91F2C] hover:bg-[#B81521] text-white font-display text-xs tracking-wider uppercase rounded-xs w-fit transition-colors"
+              >
+                <Ticket className="w-3.5 h-3.5" aria-hidden="true" />
+                <span>BELI TIKET DI ARTATIX</span>
+                <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
+              </a>
             </div>
 
             <div className="p-5 bg-black/60 border border-white/[0.06] rounded-xs space-y-2">
@@ -269,7 +285,7 @@ export default function EventGuidePage() {
                 Kebersihan &amp; Ketertiban
               </h4>
               <p>
-                GOR Pancasila / Nusantara berada di dalam lingkungan akademik UGM. Seluruh pengunjung diharapkan menjaga kebersihan arena dan mematuhi tata tertib kampus.
+                GOR Nusantara UGM berada di dalam lingkungan akademik UGM. Seluruh pengunjung diharapkan menjaga kebersihan arena dan mematuhi tata tertib kampus.
               </p>
             </div>
           </div>
@@ -279,7 +295,7 @@ export default function EventGuidePage() {
       {/* ─────────────────────────────────────────────────────────────────
           SECTION 4: MATCH SCHEDULE & BOUT ORDER NOTICE
          ───────────────────────────────────────────────────────────────── */}
-      <section id="jadwal-pertandingan" className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-12 py-8 w-full">
+      <section id="jadwal-pertandingan" className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-12 py-8 w-full scroll-mt-24 sm:scroll-mt-28">
         <div className="p-6 sm:p-8 bg-[#0E0E12] border border-white/10 border-l-4 border-l-amber-500 rounded-xs space-y-3">
           <div className="flex items-center gap-2.5 text-amber-400">
             <Clock className="w-4 h-4 shrink-0" />
@@ -293,7 +309,7 @@ export default function EventGuidePage() {
           </p>
 
           <p className="text-xs text-[#86868B]">
-            Panitia tidak menerbitkan jadwal pertandingan fiktif sebelum drawing resmi disahkan. Simak pembaruan berkala melalui halaman <Link href="/whats-new" className="text-white underline hover:text-[#EF3340]">What&apos;s New</Link> dan Instagram resmi panitia.
+            Panitia tidak menerbitkan jadwal pertandingan fiktif sebelum drawing resmi disahkan. Simak pembaruan berkala melalui halaman <Link href="/championship" className="text-white underline hover:text-[#EF3340]">7 Program Kejuaraan</Link> dan Instagram resmi panitia <a href={jkbfLinks.instagram} target="_blank" rel="noopener noreferrer" className="text-white underline hover:text-[#EF3340]">@jogjakickboxingfestival</a>.
           </p>
         </div>
       </section>
@@ -301,7 +317,7 @@ export default function EventGuidePage() {
       {/* ─────────────────────────────────────────────────────────────────
           SECTION 5: OPERATIONAL CONTACTS SEPARATION
          ───────────────────────────────────────────────────────────────── */}
-      <section id="kontak-operasional" className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-12 py-10 w-full">
+      <section id="kontak-operasional" className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-12 py-10 w-full scroll-mt-24 sm:scroll-mt-28">
         <div className="border-b border-white/[0.08] pb-6 mb-8">
           <div className="inline-flex items-center gap-2 mb-2">
             <span className="w-2 h-2 rounded-xs bg-[#D91F2C]" />
@@ -317,32 +333,58 @@ export default function EventGuidePage() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="p-6 bg-[#0E0E12] border border-white/10 rounded-xs space-y-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="p-6 bg-[#0E0E12] border border-[#D91F2C]/40 rounded-xs space-y-4 flex flex-col justify-between">
             <div className="space-y-1">
-              <span className="font-technical text-[10px] font-bold uppercase tracking-wider text-[#D91F2C]">
-                DIVISI REGISTRASI FIGHTER
+              <span className="font-technical text-[10px] font-bold uppercase tracking-wider text-[#EF3340]">
+                DIVISI TIKET PENONTON
               </span>
               <h3 className="font-display text-2xl uppercase text-white">
-                Priya Pratama
+                {ticketConfig.contactPerson.name}
               </h3>
               <p className="text-xs text-[#A1A1AA]">
-                Khusus konsultasi pendaftaran atlet, verifikasi formulir Google Form, berkas administrasi peserta, dan konfirmasi kelas tanding.
+                Informasi pembelian tiket Presale 1 di Artatix, akses tribun VIP &amp; Standing, serta konfirmasi penonton umum.
               </p>
             </div>
             <a
-              href={jkbfLinks.fighterSupportWhatsApp}
+              href={ticketConfig.contactPerson.whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-5 py-3 bg-[#D91F2C] hover:bg-[#B81521] text-white font-technical text-xs font-bold uppercase tracking-wider rounded-xs transition-colors"
+              className="inline-flex items-center gap-2 px-5 py-3 bg-[#D91F2C] hover:bg-[#B81521] text-white font-technical text-xs font-bold uppercase tracking-wider rounded-xs transition-colors w-fit"
             >
               <PhoneCall className="w-3.5 h-3.5" />
-              <span>WHATSAPP ADMIN FIGHTER (PRIYA)</span>
+              <span>WHATSAPP INFO TIKET (NAFO)</span>
               <ArrowUpRight className="w-3.5 h-3.5" />
             </a>
           </div>
 
-          <div className="p-6 bg-[#0E0E12] border border-white/10 rounded-xs space-y-4">
+          <RegistrationGate>
+            <div className="p-6 bg-[#0E0E12] border border-white/10 rounded-xs space-y-4 flex flex-col justify-between">
+              <div className="space-y-1">
+                <span className="font-technical text-[10px] font-bold uppercase tracking-wider text-[#D91F2C]">
+                  DIVISI REGISTRASI FIGHTER
+                </span>
+                <h3 className="font-display text-2xl uppercase text-white">
+                  Priya Pratama
+                </h3>
+                <p className="text-xs text-[#A1A1AA]">
+                  Khusus konsultasi pendaftaran atlet, verifikasi formulir Google Form, berkas administrasi peserta, dan konfirmasi kelas tanding.
+                </p>
+              </div>
+              <a
+                href={jkbfLinks.fighterSupportWhatsApp}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-5 py-3 bg-white/[0.08] hover:bg-[#D91F2C] border border-white/20 text-white font-technical text-xs font-bold uppercase tracking-wider rounded-xs transition-colors w-fit"
+              >
+                <PhoneCall className="w-3.5 h-3.5" />
+                <span>WHATSAPP ADMIN FIGHTER (PRIYA)</span>
+                <ArrowUpRight className="w-3.5 h-3.5" />
+              </a>
+            </div>
+          </RegistrationGate>
+
+          <div className="p-6 bg-[#0E0E12] border border-white/10 rounded-xs space-y-4 flex flex-col justify-between">
             <div className="space-y-1">
               <span className="font-technical text-[10px] font-bold uppercase tracking-wider text-[#D91F2C]">
                 DIVISI KEMITRAAN &amp; SPONSORSHIP
@@ -358,7 +400,7 @@ export default function EventGuidePage() {
               href={jkbfLinks.partnershipWhatsApp}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-5 py-3 bg-white/[0.08] hover:bg-white/[0.15] border border-white/20 text-white font-technical text-xs font-bold uppercase tracking-wider rounded-xs transition-colors"
+              className="inline-flex items-center gap-2 px-5 py-3 bg-white/[0.08] hover:bg-white/[0.15] border border-white/20 text-white font-technical text-xs font-bold uppercase tracking-wider rounded-xs transition-colors w-fit"
             >
               <PhoneCall className="w-3.5 h-3.5" />
               <span>WHATSAPP KEMITRAAN &amp; SPONSOR (ARDI)</span>

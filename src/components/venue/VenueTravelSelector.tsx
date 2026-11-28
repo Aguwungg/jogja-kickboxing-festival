@@ -28,7 +28,7 @@ export default function VenueTravelSelector() {
   const handleCopyVenueName = async () => {
     try {
       await navigator.clipboard.writeText(
-        "GOR Pancasila UGM (GOR Nusantara UGM), Bulaksumur, Sleman, Yogyakarta"
+        "GOR Nusantara UGM, Bulaksumur, Sleman, Yogyakarta"
       );
       setCopied(true);
       setTimeout(() => setCopied(false), 2500);
@@ -40,6 +40,7 @@ export default function VenueTravelSelector() {
   };
 
   const handleGetDirections = () => {
+    const venueCoords = "-7.771239,110.377651";
     if (selectedPoint.type === "current_location") {
       setIsLocating(true);
       if (typeof window !== "undefined" && "geolocation" in navigator) {
@@ -48,26 +49,25 @@ export default function VenueTravelSelector() {
             setIsLocating(false);
             const lat = pos.coords.latitude;
             const lng = pos.coords.longitude;
-            const url = `https://www.google.com/maps/dir/?api=1&origin=${lat},${lng}&destination=GOR+Pancasila+UGM+Yogyakarta`;
+            const url = `https://www.google.com/maps/dir/?api=1&origin=${lat},${lng}&destination=${venueCoords}`;
             window.open(url, "_blank", "noopener,noreferrer");
           },
           () => {
             setIsLocating(false);
-            // Fallback: let Google Maps detect device location
-            const url = `https://www.google.com/maps/dir/?api=1&origin=Current+Location&destination=GOR+Pancasila+UGM+Yogyakarta`;
+            const url = `https://www.google.com/maps/dir/?api=1&origin=Current+Location&destination=${venueCoords}`;
             window.open(url, "_blank", "noopener,noreferrer");
           },
           { timeout: 7000 }
         );
       } else {
         setIsLocating(false);
-        const url = `https://www.google.com/maps/dir/?api=1&origin=Current+Location&destination=GOR+Pancasila+UGM+Yogyakarta`;
+        const url = `https://www.google.com/maps/dir/?api=1&origin=Current+Location&destination=${venueCoords}`;
         window.open(url, "_blank", "noopener,noreferrer");
       }
     } else {
       const url = `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(
         selectedPoint.query
-      )}&destination=GOR+Pancasila+UGM+Yogyakarta`;
+      )}&destination=${venueCoords}`;
       window.open(url, "_blank", "noopener,noreferrer");
     }
   };
@@ -145,7 +145,7 @@ export default function VenueTravelSelector() {
                   {pt.badge}
                 </span>
                 <span
-                  className={`text-xs sm:text-sm font-semibold block truncate ${
+                  className={`text-xs sm:text-sm font-semibold block leading-snug ${
                     isSelected ? "text-white" : "text-[#D4D4D8]"
                   }`}
                 >
@@ -162,7 +162,7 @@ export default function VenueTravelSelector() {
         <div className="text-xs text-[#86868B] font-sans">
           <span>Tujuan Akhir: </span>
           <strong className="text-white">
-            {EVENT_CONFIG.venue.name} ({EVENT_CONFIG.venue.officialFacilityName})
+            {EVENT_CONFIG.venue.name}, Yogyakarta
           </strong>
         </div>
 

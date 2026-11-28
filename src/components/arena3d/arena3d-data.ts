@@ -81,10 +81,10 @@ export const ARENA_ZONES: ZoneDetail[] = [
     category: "TATAMI",
     color: "#e0222f",
     daySpecific: 1,
-    capacityText: "1 Matras Tatami 7 × 7 m",
-    specText: "Matras busa kompresi densitas tinggi dengan area tanding pusat 2.4 × 2.4 m",
+    capacityText: "1 Matras Tatami Standar WAKO",
+    specText: "Matras busa kompresi densitas tinggi resmi untuk disiplin Point Fighting & Kick Light",
     description:
-      "Area disiplin tatami (Point Fighting & Kick Light) pada Layout 01. Dikelilingi 2 baris kursi VIP lepasan untuk pengawasan teknis dan penonton VIP.",
+      "1 arena disiplin tatami (Point Fighting & Kick Light) pada Layout 01. Dikelilingi 2 baris kursi VIP lepasan untuk pengawasan teknis dan penonton VIP.",
     cameraTarget: [8.5, 0.5, 12.5],
     cameraDistance: 28,
   },
@@ -96,7 +96,7 @@ export const ARENA_ZONES: ZoneDetail[] = [
     capacityText: "Panggung Utama 13 × 2.2 m",
     specText: "Ketinggian panggung 1.0 m dengan backdrop panggung utama 12 × 4.6 m",
     description:
-      "Panggung seremonial, pembukaan resmi, dan penyerahan medali kejuaraan JKBF 2026 di sisi timur hall.",
+      "Panggung seremonial, pembukaan resmi, penyerahan medali kejuaraan, serta pertunjukan musik JKBF 2026 (Day 2) di sisi timur hall.",
     cameraTarget: [33.9, 1.5, 12.5],
     cameraDistance: 36,
   },
@@ -246,5 +246,5 @@ export const LEGEND_ITEMS = [
 ];
 
 export const DISCLAIMER_NOTE =
-  "Angka merupakan estimasi berdasarkan rancangan layout dan bukan kapasitas operasional final. Penyelenggara berhak menyesuaikan alokasi teknis demi keselamatan dan kelancaran event.";
+  "Denah arena 3D resmi JKBF 2026 (1 Tatami & 1 Ring) yang telah disetujui dan berizin untuk GOR Nusantara UGM. Kapasitas dapat disesuaikan seperlunya untuk standar keselamatan pertandingan WAKO.";
 

@@ -33,18 +33,18 @@ const siteUrl =
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "JOGJA KICKBOXING FESTIVAL 2026 — 19–20 Desember 2026 | GOR Pancasila UGM",
+    default: "JOGJA KICKBOXING FESTIVAL 2026 — 19–20 Desember 2026 | GOR Nusantara UGM",
     template: "%s | JKBF 2026",
   },
   description:
-    "Website resmi Jogja Kickboxing Festival 2026 — 19–20 Desember 2026 di GOR Pancasila UGM, Yogyakarta. Kejuaraan kickboxing resmi standar WAKO. #JOGJAPUNYANYALI.",
+    "Website resmi Jogja Kickboxing Festival 2026 — 19–20 Desember 2026 di GOR Nusantara UGM, Yogyakarta. Kejuaraan kickboxing resmi standar WAKO. #JOGJAPUNYANYALI.",
   alternates: {
     canonical: "/",
   },
   keywords: [
     "Jogja Kickboxing Festival",
     "JKBF 2026",
-    "GOR Pancasila UGM",
+    "GOR Nusantara UGM",
     "kickboxing Yogyakarta",
     "Kejurda Kickboxing DIY",
     "Redy Open Championship II",
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "JOGJA KICKBOXING FESTIVAL 2026 — 19–20 Desember 2026",
     description:
-      "19–20 Desember 2026 di GOR Pancasila UGM, Yogyakarta. Dua hari semangat kompetisi, sportivitas, dan hiburan dalam satu festival kickboxing resmi — #JOGJAPUNYANYALI.",
+      "19–20 Desember 2026 di GOR Nusantara UGM, Yogyakarta. Dua hari semangat kompetisi, sportivitas, dan hiburan dalam satu festival kickboxing resmi — #JOGJAPUNYANYALI.",
     siteName: "JKBF 2026",
     locale: "id_ID",
     type: "website",
@@ -65,7 +65,7 @@ export const metadata: Metadata = {
         url: "/images/jkbf-photo/preview/jkbf-og-image-1200x630.webp",
         width: 1200,
         height: 630,
-        alt: "Jogja Kickboxing Festival 2026 — 19–20 Desember 2026 — GOR Pancasila UGM",
+        alt: "Jogja Kickboxing Festival 2026 — 19–20 Desember 2026 — GOR Nusantara UGM",
       },
       {
         url: "/images/jkbf-brand-poster.png",
@@ -79,7 +79,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "JOGJA KICKBOXING FESTIVAL 2026 — 19–20 Desember 2026",
     description:
-      "GOR Pancasila UGM, Yogyakarta. #JOGJAPUNYANYALI — RISE • FIGHT • CONQUER.",
+      "GOR Nusantara UGM, Yogyakarta. #JOGJAPUNYANYALI — RISE • FIGHT • CONQUER.",
     images: ["/images/jkbf-photo/preview/jkbf-og-image-1200x630.webp"],
   },
   robots: {
@@ -101,7 +101,7 @@ const eventStructuredData = {
   eventStatus: "https://schema.org/EventScheduled",
   location: {
     "@type": "Place",
-    name: "GOR Pancasila UGM",
+    name: "GOR Nusantara UGM",
     address: {
       "@type": "PostalAddress",
       addressLocality: "Yogyakarta",

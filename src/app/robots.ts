@@ -4,7 +4,7 @@ const baseUrl =
   process.env.NEXT_PUBLIC_SITE_URL ||
   (process.env.VERCEL_PROJECT_PRODUCTION_URL
     ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-    : "https://jogja-kickboxing-festival-o2tu.vercel.app");
+    : "https://jogjakickboxingfestival.com");
 
 export default function robots(): MetadataRoute.Robots {
   return {
@@ -12,10 +12,9 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
-        disallow: ["/admin", "/api", "/arena-3d"],
+        disallow: ["/admin", "/api"],
       },
     ],
     sitemap: `${baseUrl}/sitemap.xml`,
   };
 }
-

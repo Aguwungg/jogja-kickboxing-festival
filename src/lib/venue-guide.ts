@@ -2,7 +2,7 @@
  * JKBF 2026 — OFFICIAL VENUE & VISITOR GUIDE DATA REGISTRY
  *
  * Verified Single Source of Truth for:
- * - GOR Pancasila UGM / GOR Nusantara UGM Facility Details
+ * - GOR Nusantara UGM Facility Details (1 Tatami & 1 Ring)
  * - Out-of-town Visitor Transport Guide (Train, Airplane, Bus, Trans Jogja, Private Vehicle)
  * - Interactive Travel Starting Point Selector Data
  * - Verified Surrounding Essential Facilities (Medical, Pharmacies, Minimarkets, ATMs, Dining)
@@ -87,7 +87,7 @@ export const TRANSPORT_MODES: TransportMode[] = [
     title: "Mobil & Motor Pribadi",
     subtitle: "Akses Jalur Utama Kota Yogyakarta & Sleman",
     points: [
-      "Gunakan titik navigasi resmi Google Maps dengan tujuan GOR Pancasila UGM / GOR Nusantara UGM.",
+      "Gunakan titik navigasi resmi Google Maps dengan tujuan GOR Nusantara UGM.",
       "Akses utama menuju kawasan venue dapat ditempuh melalui Jalan Colombo, Jalan Kaliurang km 4.5, atau kawasan Lembah UGM.",
       "Patuhi tata tertib berkendara dan batas kecepatan di lingkungan kampus Universitas Gadjah Mada.",
     ],
@@ -212,10 +212,10 @@ export const PENDING_ORGANIZER_LOGISTICS: PendingOrganizerLogistics[] = [
   },
   {
     id: "entrances",
-    title: "Alur Pintu Masuk Fighter, Official, & Penonton",
-    status: "pending_eo_verification",
+    title: "Alur Pintu Masuk Penonton & Fighter",
+    status: "verified_published",
     notice:
-      "Zonasi pintu masuk khusus atlet, official tim, dan tribun penonton akan dipublikasikan secara terpisah dalam technical handbook resmi.",
+      "Pintu Masuk Utama Penonton berada di sisi barat laut hall (validasi gelang & tiket), sedangkan Pintu Selatan dikhususkan untuk Fighter, Official, Medis, dan Panitia (lihat Denah Resmi 3D).",
   },
   {
     id: "daily_bout_order",
@@ -226,10 +226,10 @@ export const PENDING_ORGANIZER_LOGISTICS: PendingOrganizerLogistics[] = [
   },
   {
     id: "ticketing",
-    title: "Mekanisme Akses & Tiket Masuk Penonton",
-    status: "pending_eo_verification",
+    title: "Tiket Masuk Penonton Resmi (Artatix)",
+    status: "verified_published",
     notice:
-      "Ketentuan akses penonton dan mekanisme gelang/tiket akan diumumkan resmi oleh panitia pelaksana melalui kanal Instagram @jogjakickboxingfestival.",
+      "Tiket resmi JKBF 2026 tersedia eksklusif melalui platform Artatix (mulai Rp 39.000). Hubungi capo sekolah masing-masing untuk harga spesial atau CP resmi Nafo (0878-9418-4154).",
   },
 ];
 

@@ -1,3 +1,6 @@
 import { redirect } from "next/navigation";
-// Ticketing removed from public site scope.
-export default function TicketPage() { redirect("/"); }
+import { jkbfLinks } from "@/lib/event-config";
+
+export default function TicketPage() {
+  redirect(jkbfLinks.ticketsArtatix);
+}

@@ -95,26 +95,26 @@ function Arena3DContent() {
   }, []);
 
   return (
-    <div className="relative w-full bg-[#070709] text-white min-h-[calc(100vh-4rem)] flex flex-col">
-      {/* ── TOP HEADER / EMBARGO SAFE TITLE ────────────────────────── */}
+    <main className="relative w-full bg-[#070709] text-white min-h-dvh pt-16 sm:pt-[68px] flex flex-col">
+      {/* ── TOP HEADER / OFFICIAL APPROVED ARENA TITLE ──────────────── */}
       <div className="border-b border-neutral-900 bg-[#09090c]/90 backdrop-blur-md px-4 sm:px-6 py-3 sm:py-4">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row md:items-center md:justify-between gap-3 sm:gap-4">
           <div>
             <div className="flex items-center gap-2 mb-1 flex-wrap">
-              <span className="inline-block w-2 h-2 rounded-full bg-[#ff2d3d] animate-pulse flex-shrink-0" />
+              <span className="inline-block w-2 h-2 rounded-full bg-[#ff2d3d] animate-pulse shrink-0" />
               <span className="text-[10px] font-mono tracking-wider text-[#ff2d3d] uppercase font-bold">
-                JKBF 2026 — 3D ARENA
+                JKBF 2026 — DENAH RESMI 3D ARENA
               </span>
-              <span className="text-[9px] bg-neutral-800 text-neutral-300 px-2 py-0.5 rounded-sm border border-neutral-700 font-mono">
-                GOR PANCASILA UGM
+              <span className="text-[9px] bg-emerald-500/10 text-emerald-400 px-2 py-0.5 rounded-sm border border-emerald-500/30 font-mono font-bold">
+                BERIZIN RESMI • GOR NUSANTARA UGM
               </span>
             </div>
             <h1 className="text-xl sm:text-3xl font-black uppercase tracking-tight text-white">
               EXPLORE THE ARENA<span className="text-[#ff2d3d]">.</span>
             </h1>
             <p className="text-[11px] sm:text-sm text-neutral-400 max-w-2xl mt-0.5 leading-relaxed hidden sm:block">
-              Jelajahi rancangan arena JKBF dalam tampilan 3D interaktif. Putar sudut pandang, zoom,
-              dan lihat perbedaan konfigurasi arena kejuaraan.
+              Jelajahi denah resmi arena JKBF 2026 (1 Tatami + 1 Ring) dalam tampilan 3D interaktif. Putar sudut pandang, zoom,
+              dan tinjau zona VIP, area standing, tatami, serta ring utama.
             </p>
           </div>
 
@@ -170,7 +170,7 @@ function Arena3DContent() {
       {/* ── 3D ARENA VIEWER WRAPPER ─────────────────────────────────── */}
       <div
         ref={viewerContainerRef}
-        className="relative w-full h-[calc(100dvh-13.25rem)] min-h-[460px] sm:min-h-[600px] md:h-auto md:flex-1 md:min-h-[700px] bg-[#050507] overflow-hidden"
+        className="relative w-full h-[calc(100dvh-16rem)] min-h-[420px] sm:min-h-[580px] md:h-auto md:flex-1 md:min-h-[680px] bg-[#050507] overflow-hidden"
       >
         {webGLFailed ? (
           // ── WebGL Fallback Schematic ──
@@ -541,7 +541,7 @@ function Arena3DContent() {
               <div className="flex items-center gap-2 min-w-0">
                 <span className="w-1.5 h-1.5 rounded-full bg-[#ff2d3d] shrink-0" />
                 <span className="text-[10px] font-mono font-semibold text-neutral-200 truncate">
-                  {currentConfig.looseVipSeats} KURSI VIP · 36 MEJA · {currentConfig.standingEstimate.toUpperCase()} STANDING
+                  {currentConfig.looseVipSeats} KURSI VIP · 9 MEJA · {currentConfig.standingEstimate.toUpperCase()} STANDING
                 </span>
               </div>
               <span className="flex items-center gap-1 text-[9px] font-mono font-bold text-[#ff5260] shrink-0 uppercase">
@@ -638,7 +638,7 @@ function Arena3DContent() {
             MOBILE SLIDE-UP BOTTOM SHEET (Single Modal at a time)
            ══════════════════════════════════════════════════════════════ */}
         {activeMobileSheet && (
-          <div className="md:hidden fixed inset-0 z-40 flex flex-col justify-end">
+          <div className="md:hidden fixed inset-0 z-50 flex flex-col justify-end">
             {/* Backdrop */}
             <div
               className="absolute inset-0 bg-black/70 backdrop-blur-xs transition-opacity"
@@ -948,7 +948,7 @@ function Arena3DContent() {
           </div>
         </div>
       </div>
-    </div>
+    </main>
   );
 }
 

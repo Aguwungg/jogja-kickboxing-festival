@@ -10,7 +10,9 @@ export default function PublicLayout({
   return (
     <>
       <Navbar />
-      <div className="pb-14 lg:pb-0">{children}</div>
+      <div id="main-content" className="pb-16 lg:pb-0">
+        {children}
+      </div>
       <Footer />
       <EventQuickAccessBar />
     </>

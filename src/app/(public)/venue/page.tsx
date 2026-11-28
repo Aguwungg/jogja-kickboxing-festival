@@ -12,7 +12,7 @@ import {
   ExternalLink,
   AlertTriangle,
 } from "lucide-react";
-import { EVENT_CONFIG } from "@/lib/event-config";
+import { EVENT_CONFIG, jkbfLinks } from "@/lib/event-config";
 import {
   TRANSPORT_MODES,
   SURROUNDING_FACILITIES,
@@ -22,10 +22,9 @@ import VenueTravelSelector from "@/components/venue/VenueTravelSelector";
 import HomeArenaPreview from "@/components/home/HomeArenaPreview";
 
 export const metadata = {
-  title:
-    "Venue & Visitor Guide: GOR Pancasila UGM (GOR Nusantara) | JKBF 2026",
+  title: "Venue & Visitor Guide: GOR Nusantara UGM | JKBF 2026",
   description:
-    "Panduan resmi rute, transportasi, dan lokasi venue Jogja Kickboxing Festival 2026 di GOR Pancasila UGM (sekarang GOR Nusantara UGM), Yogyakarta. 19–20 Desember 2026.",
+    "Panduan resmi rute, transportasi, dan lokasi venue Jogja Kickboxing Festival 2026 di GOR Nusantara UGM, Yogyakarta (1 Tatami & 1 Ring). 19–20 Desember 2026.",
 };
 
 export default function VenuePage() {
@@ -52,7 +51,7 @@ export default function VenuePage() {
                 {EVENT_CONFIG.venue.name}
               </span>
               <span className="font-technical text-sm sm:text-base uppercase tracking-[0.18em] text-[#EF3340] font-bold block mt-1">
-                Sekarang bernama {EVENT_CONFIG.venue.officialFacilityName}
+                KAWASAN LEMBAH UGM / BULAKSUMUR • 1 TATAMI &amp; 1 RING
               </span>
             </div>
           </div>
@@ -93,17 +92,17 @@ export default function VenuePage() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 border border-white/10 bg-[#111114] rounded-sm overflow-hidden shadow-2xl">
           {/* Verified Venue Map & Technical Architecture Card */}
           <div className="lg:col-span-7 relative min-h-[340px] sm:min-h-[420px] lg:min-h-[480px] bg-[#0A0A0C] overflow-hidden flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-white/10">
-            {/* Interactive Dark Map Embed */}
+            {/* Interactive Clean Map Embed */}
             <div className="relative w-full h-[260px] sm:h-[300px] lg:h-[340px] bg-black">
               <iframe
-                title="Peta Lokasi Resmi GOR Pancasila UGM (GOR Nusantara)"
+                title="Peta Lokasi Resmi GOR Nusantara UGM"
                 src="https://maps.google.com/maps?q=-7.771239,110.377651&hl=id&z=16&output=embed"
                 width="100%"
                 height="100%"
-                style={{ border: 0, filter: "invert(90%) hue-rotate(180deg) contrast(110%)" }}
+                style={{ border: 0, filter: "brightness(0.92) contrast(1.06)" }}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                className="w-full h-full opacity-80"
+                className="w-full h-full"
               />
               <div className="absolute top-4 left-4 z-10 px-3 py-1 bg-black/90 border border-white/20 backdrop-blur-md rounded-xs flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-[#D91F2C] animate-pulse" />
@@ -122,7 +121,7 @@ export default function VenuePage() {
             <div className="p-4 sm:p-6 bg-[#111114] grid grid-cols-2 gap-3 sm:gap-4 border-t border-white/10">
               <div className="p-3 bg-black/60 border border-white/10 rounded-xs">
                 <span className="font-technical text-[9px] text-[#86868B] uppercase tracking-wider block">FASILITAS LAPANGAN</span>
-                <span className="font-display text-sm sm:text-base uppercase text-white font-bold">2 TATAMI + 1 RING</span>
+                <span className="font-display text-sm sm:text-base uppercase text-white font-bold">1 TATAMI + 1 RING</span>
               </div>
               <div className="p-3 bg-black/60 border border-white/10 rounded-xs">
                 <span className="font-technical text-[9px] text-[#86868B] uppercase tracking-wider block">TRIBUN SPECTATOR</span>
@@ -149,9 +148,6 @@ export default function VenuePage() {
                 <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl uppercase tracking-wide text-white leading-none">
                   {EVENT_CONFIG.venue.name}
                 </h2>
-                <p className="font-technical text-sm uppercase tracking-[0.18em] text-[#EF3340] font-semibold">
-                  (GOR NUSANTARA UGM)
-                </p>
                 <p className="font-technical text-xs uppercase tracking-[0.15em] text-[#86868B] pt-1">
                   {EVENT_CONFIG.venue.area}
                 </p>
@@ -172,7 +168,7 @@ export default function VenuePage() {
               <div className="flex items-start gap-2.5 text-xs text-[#86868B]">
                 <ShieldCheck className="w-4 h-4 text-[#D91F2C] shrink-0 mt-0.5" />
                 <p className="leading-relaxed">
-                  Titik navigasi Google Maps telah diverifikasi mengarah tepat ke gerbang kompleks olahraga GOR Pancasila / Nusantara UGM.
+                  Titik navigasi Google Maps telah diverifikasi mengarah tepat ke gerbang kompleks olahraga GOR Nusantara UGM.
                 </p>
               </div>
             </div>
@@ -196,6 +192,16 @@ export default function VenuePage() {
                 <span>LIHAT 7 PROGRAM KEJUARAAN</span>
                 <ArrowUpRight className="w-4 h-4" />
               </Link>
+
+              <a
+                href={jkbfLinks.ticketsArtatix}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full py-3 px-6 bg-black/70 hover:bg-[#D91F2C]/15 border border-[#D91F2C]/45 text-[#EF3340] hover:text-white font-display text-sm tracking-wider uppercase transition-all rounded-xs inline-flex items-center justify-center gap-2"
+              >
+                <span>BELI TIKET RESMI (ARTATIX)</span>
+                <ArrowUpRight className="w-4 h-4" />
+              </a>
             </div>
           </div>
         </div>
@@ -359,24 +365,33 @@ export default function VenuePage() {
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
-            {PENDING_ORGANIZER_LOGISTICS.map((item) => (
-              <div
-                key={item.id}
-                className="p-3.5 bg-black/60 border border-white/[0.08] rounded-xs space-y-1"
-              >
-                <div className="flex items-center justify-between gap-2">
-                  <span className="font-technical text-[10px] font-bold text-white uppercase tracking-wider">
-                    {item.title}
-                  </span>
-                  <span className="font-technical text-[9px] uppercase px-1.5 py-0.5 bg-amber-500/10 text-amber-400 border border-amber-500/20 rounded-xs">
-                    KOORDINASI FINAL
-                  </span>
+            {PENDING_ORGANIZER_LOGISTICS.map((item) => {
+              const isPublished = item.status === "verified_published";
+              return (
+                <div
+                  key={item.id}
+                  className="p-3.5 bg-black/60 border border-white/[0.08] rounded-xs space-y-1"
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="font-technical text-[10px] font-bold text-white uppercase tracking-wider">
+                      {item.title}
+                    </span>
+                    <span
+                      className={`font-technical text-[9px] uppercase px-1.5 py-0.5 rounded-xs border shrink-0 ${
+                        isPublished
+                          ? "bg-emerald-500/10 text-emerald-400 border-emerald-500/30"
+                          : "bg-amber-500/10 text-amber-400 border-amber-500/20"
+                      }`}
+                    >
+                      {isPublished ? "TERSEDIA RESMI" : "KOORDINASI FINAL"}
+                    </span>
+                  </div>
+                  <p className="text-[11px] text-[#71717A] leading-snug">
+                    {item.notice}
+                  </p>
                 </div>
-                <p className="text-[11px] text-[#71717A] leading-snug">
-                  {item.notice}
-                </p>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </section>

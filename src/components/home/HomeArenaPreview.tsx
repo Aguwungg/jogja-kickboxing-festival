@@ -43,11 +43,11 @@ export default function HomeArenaPreview() {
             <span className="font-technical text-[10px] sm:text-xs font-bold uppercase tracking-[0.25em] text-[#D91F2C]">
               JKBF 2026 • 3D ARENA EXPERIENCE
             </span>
-            <span className="text-[10px] bg-amber-500/10 text-amber-400 px-2.5 py-0.5 rounded-xs border border-amber-500/30 font-technical uppercase font-bold tracking-wider">
-              VISUALISASI KONSEP 3D // BUKAN DENAH RESMI VENUE
+            <span className="text-[10px] bg-emerald-500/10 text-emerald-400 px-2.5 py-0.5 rounded-xs border border-emerald-500/30 font-technical uppercase font-bold tracking-wider">
+              DENAH RESMI 3D // BERIZIN RESMI
             </span>
             <span className="text-[9px] bg-white/[0.06] text-[#A1A1A6] px-2 py-0.5 rounded-xs border border-white/10 font-technical">
-              GOR PANCASILA UGM
+              GOR NUSANTARA UGM • 1 TATAMI + 1 RING
             </span>
           </div>
 
@@ -55,35 +55,37 @@ export default function HomeArenaPreview() {
             ARENA 3D INTERAKTIF<span className="text-[#D91F2C]">.</span>
           </h2>
           <p className="text-xs sm:text-sm text-[#86868B] font-sans max-w-xl mt-2 leading-relaxed">
-            Putar dan zoom layout ring pertandingan, tatami, panggung utama, serta area VIP.
+            Jelajahi denah resmi arena JKBF 2026 di GOR Nusantara UGM: putar dan zoom tata letak 1 Ring Pertandingan, 1 Matras Tatami, panggung utama, serta zona VIP &amp; standing.
           </p>
         </div>
 
         {/* Layout Switcher Tabs */}
         <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2">
-          <div className="flex bg-[#111114] p-1 rounded-sm border border-white/10">
+          <div className="grid grid-cols-2 sm:flex bg-[#111114] p-1 rounded-sm border border-white/10 gap-1">
             <button
+              type="button"
               onClick={() => setLayoutId(1)}
-              className={`flex-1 sm:flex-initial px-3 sm:px-4 py-2 rounded-xs text-[11px] sm:text-xs font-bold transition-all flex items-center justify-center gap-2 ${
+              className={`px-2.5 sm:px-4 py-2 rounded-xs text-[10px] sm:text-xs font-bold transition-all flex items-center justify-center gap-1.5 sm:gap-2 ${
                 layoutId === 1
                   ? "bg-[#D91F2C] text-white shadow-md shadow-red-950/40"
                   : "text-[#A1A1A6] hover:text-white hover:bg-white/[0.04]"
               }`}
             >
-              <span className="w-1.5 h-1.5 rounded-full bg-white opacity-80" />
-              <span>DAY 1: TATAMI + RING (19 DES)</span>
+              <span className="w-1.5 h-1.5 rounded-full bg-white opacity-80 shrink-0" />
+              <span className="truncate">DAY 1: TATAMI + RING</span>
             </button>
 
             <button
+              type="button"
               onClick={() => setLayoutId(2)}
-              className={`flex-1 sm:flex-initial px-3 sm:px-4 py-2 rounded-xs text-[11px] sm:text-xs font-bold transition-all flex items-center justify-center gap-2 ${
+              className={`px-2.5 sm:px-4 py-2 rounded-xs text-[10px] sm:text-xs font-bold transition-all flex items-center justify-center gap-1.5 sm:gap-2 ${
                 layoutId === 2
                   ? "bg-[#D91F2C] text-white shadow-md shadow-red-950/40"
                   : "text-[#A1A1A6] hover:text-white hover:bg-white/[0.04]"
               }`}
             >
-              <span className="w-1.5 h-1.5 rounded-full bg-white opacity-80" />
-              <span>DAY 2: RING + STANDING (20 DES)</span>
+              <span className="w-1.5 h-1.5 rounded-full bg-white opacity-80 shrink-0" />
+              <span className="truncate">DAY 2: RING + STANDING</span>
             </button>
           </div>
 
@@ -211,10 +213,10 @@ export default function HomeArenaPreview() {
         <div className="grid grid-cols-2 md:grid-cols-4 border-t border-white/10 divide-x divide-white/10 bg-[#0d0d12]">
           <div className="p-3 sm:p-4">
             <div className="text-[10px] font-technical uppercase text-[#86868B]">
-              DISIPLIN PERTANDINGAN
+              FASILITAS PERTANDINGAN
             </div>
             <div className="text-sm sm:text-base font-bold text-[#F5F5F7] mt-0.5">
-              Tatami &amp; Ringsport
+              1 Tatami + 1 Ring
             </div>
             <div className="text-[10px] text-[#A1A1A6] mt-0.5">
               Standar Regulasi WAKO
@@ -259,14 +261,14 @@ export default function HomeArenaPreview() {
         </div>
       </div>
 
-      {/* ── DISCLAIMER NOTE (OFFICIAL CLARIFICATION) ──────────────────── */}
-      <div className="mt-4 p-4 bg-black/75 border border-amber-500/25 rounded-xs flex items-start gap-3.5 text-xs text-[#A1A1A6] leading-relaxed">
-        <Info className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
+      {/* ── OFFICIAL ARENA NOTE ────────────────────────────────────────── */}
+      <div className="mt-4 p-4 bg-black/75 border border-white/15 rounded-xs flex items-start gap-3.5 text-xs text-[#A1A1A6] leading-relaxed">
+        <Info className="w-4 h-4 text-[#D91F2C] shrink-0 mt-0.5" />
         <p>
           <strong className="text-white uppercase font-technical tracking-wider">
-            VISUALISASI KONSEP 3D:{" "}
+            DENAH RESMI ARENA JKBF 2026:{" "}
           </strong>
-          Model ini merupakan ilustrasi konsep dan bukan denah, tata letak, atau konfigurasi resmi GOR untuk JKBF 2026. Denah gerbang masuk, alur tiket, dan kapasitas operasional resmi akan diumumkan secara terpisah oleh Pengprov KBI DIY dan panitia pelaksana.
+          Tata letak 1 Ring 6×6m standar WAKO, 1 area Tatami, zona VIP, dan tribun standing ini merupakan konfigurasi resmi yang telah ditetapkan dan memperoleh izin penyelenggaraan di GOR Nusantara UGM.
         </p>
       </div>
     </section>

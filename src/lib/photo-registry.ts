@@ -7,7 +7,7 @@
  * Mandatory rules:
  * 1. These are historical archival documentary photographs from prior Redy Jogja kickboxing events.
  * 2. They must NEVER be represented as photos of the future JKBF 2026 event.
- * 3. They must NEVER be represented as photos of the future venue (GOR Pancasila / Nusantara UGM).
+ * 3. They must NEVER be represented as photos of the future venue (GOR Nusantara UGM).
  * 4. Pictured athletes must NOT be identified as confirmed 2026 participants.
  * 5. Respect photographer/event provenance and maintain authentic, non-generative visual integrity.
  */
@@ -49,7 +49,7 @@ export const PHOTO_REGISTRY: Record<string, PhotoEntry> = {
     visualTreatment: "HIGH_CONTRAST_BW",
     aspectRatio: { desktop: "16/9", mobile: "4/5" },
     focalPoint: { desktop: "center 35%", mobile: "center 25%" },
-    historicalNote: "Dokumentasi arsip kejuaraan kickboxing terdahulu oleh Redy Jogja; bukan foto venue GOR Pancasila UGM maupun peserta terkonfirmasi 2026.",
+    historicalNote: "Dokumentasi arsip kejuaraan kickboxing terdahulu oleh Redy Jogja; bukan foto venue GOR Nusantara UGM maupun peserta terkonfirmasi 2026.",
   },
 
   "hero-fight-mobile": {

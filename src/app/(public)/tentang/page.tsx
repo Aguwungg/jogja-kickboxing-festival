@@ -4,17 +4,17 @@ import {
   Scale,
   ArrowUpRight,
   Check,
-  MessageCircle,
   Calendar,
   MapPin,
 } from "lucide-react";
 import { EVENT_CONFIG } from "@/lib/event-config";
 import { PHOTO_REGISTRY } from "@/lib/photo-registry";
+import CoordinatorsGrid from "@/components/contact/CoordinatorsGrid";
 
 export const metadata = {
   title: "Tentang JKBF 2026 | Jogja Kickboxing Festival",
   description:
-    "Pusat informasi resmi Jogja Kickboxing Festival 2026 — 19–20 Desember 2026 di GOR Pancasila UGM, Yogyakarta. Profil penyelenggara, program kejuaraan, dan regulasi WAKO.",
+    "Pusat informasi resmi Jogja Kickboxing Festival 2026 — 19–20 Desember 2026 di GOR Nusantara UGM, Yogyakarta. Profil penyelenggara, program kejuaraan, dan regulasi WAKO.",
 };
 
 export default function TentangPage() {
@@ -44,7 +44,7 @@ export default function TentangPage() {
 
           <Link
             href="/kontak"
-            className="px-6 py-3 bg-[#141416] hover:bg-white/10 border border-white/15 text-[#F4F0E8] font-display text-base tracking-wider uppercase transition-colors inline-flex items-center justify-center gap-2 rounded-full shrink-0"
+            className="px-6 py-3 bg-[#141416] hover:bg-white/10 border border-white/15 text-[#F4F0E8] font-display text-base tracking-wider uppercase transition-colors inline-flex items-center justify-center gap-2 rounded-xs shrink-0"
           >
             <span>KONTAK PANITIA</span>
           </Link>
@@ -511,32 +511,7 @@ export default function TentangPage() {
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs font-sans">
-            {EVENT_CONFIG.contact.coordinators.map((c) => (
-              <div
-                key={c.id}
-                className="p-6 bg-[#111114] border border-white/10 hover:border-[#D91F2C] rounded-sm shadow-xl transition-all flex flex-col justify-between gap-4"
-              >
-                <div className="space-y-2">
-                  <span className="font-technical text-[10px] uppercase text-[#D91F2C] font-bold tracking-wider">
-                    {c.badge}
-                  </span>
-                  <p className="font-display text-2xl uppercase text-white">{c.name}</p>
-                  <p className="text-[#86868B] leading-relaxed">{c.description}</p>
-                </div>
-                <a
-                  href={c.whatsappUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 px-5 py-3 bg-[#D91F2C] hover:bg-[#B81521] text-white font-display text-sm uppercase tracking-wider rounded-xs transition-all w-fit"
-                >
-                  <MessageCircle className="w-4 h-4" />
-                  <span>{c.ctaLabel}</span>
-                  <ArrowUpRight className="w-4 h-4" />
-                </a>
-              </div>
-            ))}
-          </div>
+          <CoordinatorsGrid />
 
           <div className="mt-4">
             <Link

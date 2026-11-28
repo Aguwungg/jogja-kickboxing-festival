@@ -2,20 +2,13 @@
  * JKBF 2026 — PUBLICATION CONTROL CONFIGURATION
  *
  * Centralized policy for public vs restricted event information.
- * Updated per Master Website Update:
- *   - Event Date (19–20 Desember 2026): APPROVED
- *   - Venue (GOR Pancasila UGM, Yogyakarta): APPROVED
- *   - Faisal Giru Mega Bintang: APPROVED
- *   - Legacy 3D Venue Model (previous venue / LED setup): UNPUBLISHED (false)
- *   - Music Artist Lineup: NOT APPROVED FOR PUBLICATION (false)
- *   - Ticketing / PPV / Merch / Fighter Directory / Bracket / Schedule / Creator Hub: FALSE
  */
 
 export const publication = {
   /** Official event dates (19–20 Desember 2026) — APPROVED */
   showEventDate: true,
 
-  /** Official venue details (GOR Pancasila UGM, Yogyakarta) — APPROVED */
+  /** Official venue details (GOR Nusantara UGM, Yogyakarta) — APPROVED */
   showVenue: true,
 
   /** Countdown timer to 19 Desember 2026 — APPROVED */
@@ -27,14 +20,15 @@ export const publication = {
   /** Music artist lineup (names, portraits, schedule) — UNPUBLISHED */
   showMusicLineup: false,
 
-  /** Legacy 3D arena layout (based on previous venue & LED setup) — UNPUBLISHED */
-  showLegacy3dArena: false,
+  /** Official 3D arena layout (approved & permitted by authorities) — APPROVED */
+  showLegacy3dArena: true,
+  showOfficial3dArena: true,
 
   /** Technical Handbook PDF download — UNPUBLISHED */
   showTechnicalHandbookDownload: false,
 
-  /** Ticket purchasing and pricing — UNPUBLISHED */
-  showTicketing: false,
+  /** Ticket purchasing via Artatix (Presale 1 Live) — APPROVED */
+  showTicketing: true,
 
   /** Fighter/athlete directory and profiles — REMOVED */
   showFighterDirectory: false,
@@ -57,7 +51,7 @@ export const publication = {
   /** City pride / voting feature — REMOVED */
   showCityPrideVoting: false,
 
-  /** Fighter registration promotion & Google Form CTA — APPROVED */
+  /** Fighter registration promotion & Google Form CTA (Auto-disables after 30 Nov 2026) — TIME-GATED */
   showFighterRegistrationPromotion: true,
 
   /** Content Challenge promotion & Google Form CTA — APPROVED */
@@ -65,9 +59,6 @@ export const publication = {
 
   /** Partnership & Sponsorship WhatsApp CTA — APPROVED */
   showPartnershipPromotion: true,
-
-  /** Curated Official Announcements / Latest Updates — APPROVED */
-  showAnnouncements: true,
 
   /** Championship programs & WAKO disciplines — APPROVED */
   showChampionshipPrograms: true,
